@@ -1,1 +1,1 @@
-[Previous Section](https://github.com/stellar-fox/cygnus/wiki)
+[Next Section](https://github.com/stellar-fox/cygnus/wiki/Introduction)
