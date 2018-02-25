@@ -1,1 +1,1 @@
-[Next Section](https://github.com/stellar-fox/cygnus/wiki/Introduction)
+© Stellar Fox 2017-2018.
