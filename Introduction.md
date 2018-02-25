@@ -9,3 +9,5 @@ One of the protocols that came out in 2014 specifically targets the problem of t
 Permission-less transfer does not necessarily exclude proper identification of clients or abiding by local and federal laws. All the participating clients and all value transfers can be properly identified and recorded according to the KYC/AML requirements of the countries where individuals involved in value exchange currently reside. Stellar protocol also allows platform operators to be in full compliance with money transmitting laws.
 
 Carefully researching and merging existing cutting-edge technologies we believe the platform can be created, which finds a "sweet spot" between complexity and ease of use, while also, being secure enough to be able to provide usability to an average user.
+
+[Previous Section](https://github.com/stellar-fox/cygnus/wiki)
