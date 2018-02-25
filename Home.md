@@ -3,5 +3,3 @@
 # Cygnus - Remittance Platform
 
 This is the Wiki page for _Cygnus_ an open source remittance platform.
-
-[Next Section](https://github.com/stellar-fox/cygnus/wiki/Introduction)
