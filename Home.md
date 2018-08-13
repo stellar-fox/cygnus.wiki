@@ -1,4 +1,4 @@
-<img src="https://stellar-fox.github.io/redshift/static/media/sf.73fbe8ac.svg" width="180">
+<img src="https://i.imgsafe.org/1a/1a4c65f351.png" width="180">
 
 # Cygnus - Remittance Platform
 
