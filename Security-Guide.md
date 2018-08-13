@@ -8,3 +8,5 @@ As mentioned above, please, never submit your secret information. The _secret_ k
 
 #### Always check your Ledger device's screen to confirm the information displayed on your computer screen is the same.
 There is a possible attack vector during transaction signing with your Ledger device. When you see confirmation on the screen for your transaction, and it looks correct, always check that the Ledger device used to sign it displays exactly the same information, especially, pay attention to the amount and destination address. It is possible that if someone cloned the website and changed transactions code to display to you your intended info and inject their destination account into the transaction. The Ledger would show that however on its screen, that is why it is important to compare the two sources of information.
+
+**In addition, please read this brief [security guide](https://www.stellar.org/blog/stellar-security-guide-protect-scammers/) provided by [Stellar](https://stellar.org).**
