@@ -1,6 +1,6 @@
-<img src="https://i.imgsafe.org/1a/1a4c65f351.png" width="180">
+<img src="https://i.imgsafe.org/7d/7d592a173c.png" width="180">
 
-# Cygnus - Remittance Platform
+# Cygnus - Social Wallet
 
 This is the Wiki page for _Cygnus_ an open source remittance platform.
 
