@@ -1,1 +1,1 @@
-© Stellar Fox 2017-2018.
+© Stellar Fox 2017-2019.
